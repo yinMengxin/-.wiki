@@ -6,7 +6,7 @@
 ##setting - Appearance&behavior -- system setting --android SDK --里面的版本随便下
 `注意打开 SDK Update Sites 左下角 Force****  前面的对勾！！就可以看到很多版本`
 
- 2、AndroidStudio 连不上dl.google.com的问题
+#  2、AndroidStudio 连不上dl.google.com的问题
 
 比如部分 could not get resource...问题
 ## 原因：
